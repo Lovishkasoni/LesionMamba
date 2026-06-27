@@ -47,7 +47,6 @@ Instead, they identify retinal abnormalities such as:
 * Hemorrhages
 * Hard Exudates
 * Soft Exudates
-* Cotton Wool Spots
 * Other retinal lesions
 
 before determining the disease severity.
